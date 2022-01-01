@@ -1,0 +1,1 @@
+[![Server](https://discordapp.com/api/guilds/797938707767623690/widget.png?style=shield)](https://discord.gg/jGFrPrm4X8)
