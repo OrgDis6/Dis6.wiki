@@ -1,19 +1,19 @@
 # 📜 General Commands
-### **avatar (av, usericon)**
+#### **avatar (av, usericon)**
 Show a user's avatar
 
 Aliases:
 
-### **userinfo (ui, user)**
+#### **userinfo (ui, user)**
 View information about a user
 
-### **serverinfo (si, server)**
+#### **serverinfo (si, server)**
 See current server information!
 
-### **botinfo (bi, info)**
+#### **botinfo (bi, info)**
 Shows interesting information about me!
 
-### **ping (p, latency, latencia, latência)**
+#### **ping (p, latency, latencia, latência)**
 A command to test if I'm connected
 
 ### **botinvite (invite, inviteme, addme, convite, invitation, suporte, support)**
