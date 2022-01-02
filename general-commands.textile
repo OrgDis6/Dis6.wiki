@@ -7,7 +7,7 @@ Aliases:
 ### **userinfo (ui, user)**
 View information about a user
 
-### **serverinfo (si, server)**
+#### **serverinfo (si, server)**
 See current server information!
 
 ### **botinfo (bi, info)**
