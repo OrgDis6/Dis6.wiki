@@ -2,6 +2,8 @@
 ### **avatar (av, usericon)**
 Show a user's avatar
 
+Aliases:
+
 ### **userinfo (ui, user)**
 View information about a user
 
